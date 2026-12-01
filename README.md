@@ -2,7 +2,7 @@
 
 Ocorrências criminais registradas por mês em cada delegacia da cidade de São Paulo desde 2002, com as áreas oficiais das delegacias, a população de cada área (Censo 2022) e indicadores dos últimos 12 meses. Organizado a partir das estatísticas mensais da Secretaria da Segurança Pública do Estado de São Paulo (SSP-SP).
 
-Dados até **setembro de 2026**. Atualizado todo mês, quando a SSP publica um mês novo.
+Dados até **outubro de 2026**. Atualizado todo mês, quando a SSP publica um mês novo.
 Site: https://dadoscrimesp.com.br · Metodologia: https://dadoscrimesp.com.br/metodologia/
 
 ## Arquivos
@@ -50,4 +50,4 @@ Projeto independente, sem vínculo com a SSP-SP.
 ## Como citar
 
 Dados de Crimes São Paulo. *Ocorrências criminais por delegacia na cidade de São Paulo, 2002–2026*.
-Dados até setembro de 2026. Disponível em: https://dadoscrimesp.com.br/dados/
+Dados até outubro de 2026. Disponível em: https://dadoscrimesp.com.br/dados/
