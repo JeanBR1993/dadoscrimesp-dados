@@ -1,7 +1,7 @@
 {
   "name": "dadoscrimesp",
   "title": "Ocorrências criminais por delegacia na cidade de São Paulo",
-  "description": "Ocorrências criminais registradas por mês em cada delegacia da cidade de São Paulo desde 2002, com as áreas oficiais das delegacias, a população de cada área (Censo 2022) e indicadores dos últimos 12 meses. Organizado a partir das estatísticas mensais da Secretaria da Segurança Pública do Estado de São Paulo (SSP-SP).",
+  "description": "Ocorrências criminais registradas por mês em cada uma das 94 delegacias de área da cidade de São Paulo desde 2002, com as áreas oficiais, a população de cada área (Censo 2022) e indicadores dos últimos 12 meses. Organizado a partir das estatísticas mensais da Secretaria da Segurança Pública do Estado de São Paulo (SSP-SP).",
   "homepage": "https://dadoscrimesp.com.br/dados/",
   "version": "2026.10",
   "temporal": {
